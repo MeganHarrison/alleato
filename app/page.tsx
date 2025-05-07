@@ -40,7 +40,7 @@ export default function Home() {
     },
     {
       title: "LEAD GENERATOR",
-      description: "AI Agent trained on all the systems you use within your business.",
+      description: "AI Agent trained on all of your business documents.",
       href: "/leads",
     },
     {
@@ -59,7 +59,9 @@ export default function Home() {
           <Link href={service.href} key={index} className="block transition-transform hover:-translate-y-1">
             <Card className="h-full transition-all duration-300 hover:shadow-[14px_27px_45px_8px_rgba(0,0,0,0.07)]">
               <CardContent className="p-6">
-                <h3 className="text-sm font-medium tracking-wide mb-2">{service.title}</h3>
+                <h3 className="text-[#44403C] font-sans text-xs font-bold tracking-[2px] leading-6 uppercase mb-2">
+                  {service.title}
+                </h3>
                 <p className="text-gray-600 text-sm">{service.description}</p>
               </CardContent>
             </Card>
